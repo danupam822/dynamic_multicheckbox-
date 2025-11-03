@@ -1,0 +1,68 @@
+name: dynamic_multicheckbox
+description: "A highly customizable Flutter widget for creating dynamic multi-select checklists with drag-to-resize, add/edit/delete capabilities, and real-time callbacks."
+version: 0.0.5
+homepage: https://github.com/danupam822/dynamic_multi_checkbox
+repository: https://github.com/danupam822/dynamic_multi_checkbox
+issue_tracker: https://github.com/danupam822/dynamic_multi_checkbox/issues
+documentation: https://pub.dev/packages/dynamic_multi_checkbox
+
+environment:
+  sdk: '>=3.8.1 <4.0.0'
+  flutter: ">=1.17.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  assets:
+    - assets/web.png
+    - assets/
+
+# topics:  # Remove this section - it's not valid in pubspec.yaml
+#   - widgets
+#   - ui
+#   - checklist
+#   - multi-select
+#   - dynamic-ui
+
+#name: dynamic_multicheckbox
+#description: "A highly customizable Flutter widget for creating dynamic multi-select checklists with drag-to-resize, add/edit/delete capabilities, and real-time callbacks."
+#version: 0.0.5
+#homepage: https://github.com/danupam822/dynamic_multi_checkbox
+#repository: https://github.com/danupam822/dynamic_multi_checkbox
+#issue_tracker: https://github.com/danupam822/dynamic_multi_checkbox/issues
+#documentation: https://pub.dev/packages/dynamic_multi_checkbox
+#
+#environment:
+#  sdk: ^3.8.1
+#  flutter: ">=1.17.0"
+#
+#dependencies:
+#  flutter:
+#    sdk: flutter
+#
+#dev_dependencies:
+#  flutter_test:
+#    sdk: flutter
+#  flutter_lints: ^5.0.0
+#
+#  flutter:
+#    assets:
+#      - assets/web.png
+#      - assets/
+#
+#topics:
+#  - widgets
+#  - ui
+#  - checklist
+#  - multi-select
+#  - dynamic-ui
+#flutter:
+#
+#
